@@ -1,0 +1,31 @@
+{
+  "title": "IV, It and CV measurement software for silicon radiation detectors",
+  "upload_type": "software",
+  "description": "<p>Python programs with graphical user interfaces (PyQt5) for the semi-automatic electrical characterisation of silicon radiation detectors (e.g. LGADs) at the LABRAD laboratory of the Radiation Detectors Group, CNM-IMB (CSIC).</p><ul><li><b>IV / It</b>: current&ndash;voltage sweeps and current&ndash;time measurements at fixed bias using 1&ndash;10 SCPI source-meters (tested with Keithley 2410; PAD and guard RING).</li><li><b>CV</b>: capacitance&ndash;voltage measurements with an HP 4284A LCR meter and two Keithley source-meters, including multi-frequency sweeps.</li></ul><p>Instruments are controlled over GPIB with PyVISA (National Instruments and Keysight VISA backends). Includes live plotting, compliance protection, a simulated dummy device for debugging, and Windows installers built with auto-py-to-exe and Inno Setup. Developed during an internship at CNM-IMB (July&ndash;September 2024), based on an earlier program by Ivan Lopez and Peter Svriha; it replaces a legacy TCL/Windows 7 measurement system.</p>",
+  "creators": [
+    {
+      "name": "Morón Rodríguez, Arnau",
+      "affiliation": "Centro Nacional de Microelectrónica - Instituto de Microelectrónica de Barcelona (CNM-IMB, CSIC)"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Moffat, Neil",
+      "affiliation": "Centro Nacional de Microelectrónica - Instituto de Microelectrónica de Barcelona (CNM-IMB, CSIC)",
+      "type": "Supervisor"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "IV measurement",
+    "CV measurement",
+    "silicon detectors",
+    "LGAD",
+    "Keithley",
+    "PyVISA",
+    "GPIB",
+    "PyQt5",
+    "detector characterisation"
+  ]
+}
