@@ -1,5 +1,7 @@
 # IV, It and CV measurement software
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25087540.svg)](https://doi.org/10.5281/zenodo.25087540)
+
 Python programs with graphical interfaces for the semi-automatic electrical characterisation of silicon radiation detectors (e.g. LGADs). They were developed for the LABRAD laboratory of the Radiation Detectors Group at CNM-IMB (CSIC), Barcelona, and replace a legacy TCL measurement system that only ran on Windows 7.
 
 ## Programs
